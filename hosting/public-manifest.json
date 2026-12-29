@@ -288,8 +288,8 @@
     },
     {
       "path": "asset/mdee-analytics.js",
-      "bytes": 7874,
-      "sha256": "2ead770966198ede5bb25d56860f6963b0836e226cdeaa0d37521e6d53748436"
+      "bytes": 12653,
+      "sha256": "388c250885ad13b9ed1afff84bf0b9ca71a32b4d3366240de788643657fbca20"
     },
     {
       "path": "asset/mdee-visit-counter-config.js",
@@ -525,8 +525,8 @@
     },
     {
       "path": "asset/mdee-analytics.js",
-      "bytes": 7714,
-      "sha256": "d02c6c901beaa0c2d5a2a427f5d6486ff906a82a5c2559cede3afd4158aa8565"
+      "bytes": 12391,
+      "sha256": "3a1633e3ede196cb3c02813d75e5a5d6e59e5ca41801abceb44c5b37e9cdcd80"
     },
     {
       "path": "asset/mdee-visit-counter-config.js",
