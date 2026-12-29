@@ -56,7 +56,9 @@ test('Wrangler config is assets only with no production routes or bindings', () 
 });
 
 function fixture(t) {
-  const scratch = process.env.TMPDIR || path.join(process.env.LOCALAPPDATA, 'hermes/cache/scratch');
+  const scratch = process.env.TMPDIR || (process.env.LOCALAPPDATA
+    ? path.join(process.env.LOCALAPPDATA, 'hermes/cache/scratch')
+    : path.join(root, '.wrangler/hosting-test-scratch'));
   fs.mkdirSync(scratch, { recursive: true });
   const dir = fs.mkdtempSync(path.join(scratch, 'mdee-hosting-test-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
