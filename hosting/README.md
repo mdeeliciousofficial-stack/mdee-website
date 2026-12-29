@@ -1,7 +1,9 @@
-# Cloudflare staging packaging (hosting-only)
+# Cloudflare static hosting (hosting-only)
 
 Baseline: `origin/main` / `70668fedc04390b66ab946debeb3fe8a9326cc8c`.
 Branch: `migration/cloudflare-hosting-preview`.
+
+Production alignment target: `main`, through the owner's approved reviewed PR. The official domains are already served by the existing Worker; keep its name `mdeelicious-website-staging`, DNS and nameservers unchanged. This documentation does not itself prove a merge or a successful deployment: verify the PR SHA, Cloudflare production-branch setting and active version after alignment. Visitor Counter production remains disabled and is a separate approval gate.
 
 ## Local build and checks
 
@@ -24,7 +26,7 @@ The production build first inspects and checks the exact reviewed path set and h
 
 ## Wrangler configuration and local runtime checks
 
-`wrangler.json` was accepted by Wrangler **4.177.0** with `deploy --dry-run`. Its bundled `config-schema.json` confirms `assets.html_handling: "none"`, `assets.not_found_handling: "none"`, `workers_dev`, `preview_urls`, and `observability.enabled`. There is no Worker entrypoint/code, no bindings (including D1), no account ID, no custom domain, no route, and no production counter. `send_metrics` and observability are disabled.
+`wrangler.json` was accepted by Wrangler **4.177.0** with `deploy --dry-run`. Its bundled `config-schema.json` confirms `assets.html_handling: "none"`, `assets.not_found_handling: "none"`, `workers_dev`, `preview_urls`, and `observability.enabled`. There is no Worker entrypoint/code, no bindings (including D1), no account ID and no production counter. The two approved custom-domain routes are exactly `mdeelicious.com` and `www.mdeelicious.com`, enabled with domain previews disabled. Preserve them on future deployments; their presence is not permission to alter DNS. `send_metrics` and observability are disabled.
 
 Use a locally installed Wrangler 4.177.0 CLI or explicitly pin that version when installing tooling **outside this repository**. For example, after installation:
 
@@ -51,11 +53,11 @@ The generated `_headers` applies `X-Robots-Tag: noindex, nofollow` to `:worker.:
 
 The existing `asset/mdee-analytics.js` restricts GA startup to exactly `https://www.mdeelicious.com` and `https://mdeelicious.com` plus opt-in. It remains byte-identical. External Maps/CDN/social resources are unchanged; the GA origin gate is not a claim that staging makes no third-party requests.
 
-## GitHub integration handoff — not performed here
+## GitHub integration and production alignment
 
-Parent chooses Workers versus Pages and owns native Cloudflare UI/account actions. This configuration targets **Workers Static Assets** and only the staging name `mdeelicious-website-staging`; Pages settings are not interchangeable with Wrangler Workers options. For an approved Workers Git connection, select only the migration branch (not `main`), use the repository root, and use `node --test hosting/tests/build.test.mjs && node hosting/build.mjs` for the build. The parent must confirm Cloudflare's production/non-production branch controls and any default deploy commands before saving; a service calling the selected branch its “production branch” must not imply approval to deploy the website's official domain. Pin Wrangler 4.177.0 in any eventual deploy command. No merge/main push, DNS, custom domains, paid resources or counter migration is authorized by this local packaging task.
+This configuration targets **Workers Static Assets** and keeps the existing Worker name `mdeelicious-website-staging`; Pages settings are not interchangeable with Wrangler Workers options. The initial approved Git connection built only the migration branch. After the separately approved reviewed PR is merged, align the Cloudflare production branch to `main`, keep repository root `/`, build command `node --test hosting/tests/build.test.mjs`, and deploy command `npx wrangler@4.177.0 deploy`. Wrangler runs the pinned packager as its custom build. Read back the repository/branch/commands and verify the deployed merge SHA and original public bytes. Do not change Worker identity, domain routes, DNS, nameservers, plan or counter activation as part of branch alignment. Preserve Vercel's old project for rollback. Root `vercel.json` sets the provider-documented global `git.deploymentEnabled: false` to disable automatic Git deployments for branches containing this configuration; it changes neither project contents nor domains and does not delete/disconnect the project or alter GitHub App permissions. Verify Vercel's resulting commit status after push/merge. Legacy branches predating this file do not inherit it: do not push them to Vercel, and disconnect the project/repository integration separately if an account-wide hard stop is required. GitHub App settings may require the owner's email verification; repository configuration is not evidence that those permissions were changed.
 
-Real edge deployment, live staging header checks, access control, GitHub integration and provider settings remain parent responsibilities. Local runtime tests are not evidence of a live deployment.
+Real edge deployment, live headers, access control, Git integration and provider settings require independent remote readback. Local runtime tests are not evidence of a live deployment. A PR's merge, production-branch selection, Cloudflare build success and official-domain source verification are separate completion checks.
 
 ## Official references
 

@@ -44,6 +44,15 @@ test('pinned baseline allowlist, SHA-256 hashes and Free limits', async () => {
   for (const file of report.files) assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root, 'dist', file.path))).digest('hex'), file.sha256);
 });
 
+test('Vercel automatic Git deployments are disabled without publishing its configuration', async () => {
+  const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json')));
+  assert.deepEqual(config, { $schema: 'https://openapi.vercel.sh/vercel.json', git: { deploymentEnabled: false } });
+  const { build } = await import('../build.mjs');
+  const report = build(root);
+  assert(!report.files.some(f => f.path === 'vercel.json'));
+  assert(!fs.existsSync(path.join(root, 'dist/vercel.json')));
+});
+
 test('Wrangler config is assets only with both approved production custom domains and no bindings', () => {
   const config = JSON.parse(fs.readFileSync(path.join(root, 'wrangler.json')));
   assert.deepEqual(config, {
