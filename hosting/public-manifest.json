@@ -1,0 +1,567 @@
+{
+  "sourceCommit": "70668fedc04390b66ab946debeb3fe8a9326cc8c",
+  "files": [
+    {
+      "path": "asset/1 BOTOL PES NGK 250G - CHATGPT 2.png",
+      "bytes": 1804785,
+      "sha256": "b907a5d983fe2f7fa68962df67c97a538cb6772f033741de5ed057081de4b20d"
+    },
+    {
+      "path": "asset/1 BOTOL SAMBAL PETAI BILIS 180G - CHATGPT 3.png",
+      "bytes": 3000604,
+      "sha256": "3bd0d598f77ef9a4a72eb633d8cf412ec556d4976f8425af4671ad7f68c9e795"
+    },
+    {
+      "path": "asset/1 BOTOL SAMBAL TALANG MASIN 180G - CHATGPT 1.png",
+      "bytes": 2309857,
+      "sha256": "30406f12cc10a0fc029ce4dc8d6b4d3df506d2dd707e89fb07e2bd520ebec065"
+    },
+    {
+      "path": "asset/1 BOTOL SAMBAL TUMIS 230G - CHATGPT 1.png",
+      "bytes": 1600419,
+      "sha256": "4f299e150758905dc2146bc4981671494125b4ecec72a5b7c15545ace76cce5c"
+    },
+    {
+      "path": "asset/1 BOTOL SOS CKT 1.5KG BG MERAH OREN.png",
+      "bytes": 1454021,
+      "sha256": "7078582e56598c7a4318d5aa9bdba1aa0dec2f782cdcb3a152f6729a524d6438"
+    },
+    {
+      "path": "asset/1 BOTOL SOS CKT 350G - CHATGPT 1.png",
+      "bytes": 1529001,
+      "sha256": "a61e220066a15aad34a842fbcfa10245ad9449e94f6399bbb14b23c918a90670"
+    },
+    {
+      "path": "asset/1 BOTOL SOS MGM 350G - CHATGPT 2.png",
+      "bytes": 1611864,
+      "sha256": "3a838f795173b2197b9f6e0d8d884a41e2a1b53338d1cd7faeda0cd7d0e40587"
+    },
+    {
+      "path": "asset/1 POUCH PES CKT 250G - CHATGPT 1.png",
+      "bytes": 1574482,
+      "sha256": "90c940e8e7eb480e5489b0b7da80924962530252028b57f24b6a2e397c2a2b28"
+    },
+    {
+      "path": "asset/1 POUCH PES MGM 250G - CHATGPT 1.png",
+      "bytes": 1556027,
+      "sha256": "6b8303ae857f8af5f9450cd1382021628a97fc879503a5177f70bbd226093f32"
+    },
+    {
+      "path": "asset/1 POUCH SAMBAL SERBAGUNA 60G - CHATGPT 1.png",
+      "bytes": 2138175,
+      "sha256": "e21aaf7bea2677d97cd66e1bb20f3255fc5b5a5aab906fbea8cf1cdf97238b9f"
+    },
+    {
+      "path": "asset/apple-touch-icon.png",
+      "bytes": 13233,
+      "sha256": "6a28f6eb3c379c6dbd2e223599f7855a37e5499dacd7f71d13b75217fc15fb4b"
+    },
+    {
+      "path": "asset/COMBO POUCH SAMBAL PETAI TALANG 60G TANGAN ORI - OREN BG.jpg",
+      "bytes": 2314450,
+      "sha256": "de696c4b31928165dbe9e47747d044277871f0e91645bbbee5e7f2d3da34965d"
+    },
+    {
+      "path": "asset/combo-sos-mgm-350g-ckt-1-5kg.png",
+      "bytes": 1894997,
+      "sha256": "7c05e125cd8871d3b6dd0d7e73c620c277f0a693448862307af9eec757bcfcd6"
+    },
+    {
+      "path": "asset/contact/CONTACT_HERO_CHAR_KOAY_TEOW_APPROVED.webp",
+      "bytes": 147384,
+      "sha256": "4345a1f7d255ed104a93d7e5aa7d121da060719c08e430af2acc4a1fd2b25563"
+    },
+    {
+      "path": "asset/contact/CONTACT_OPERATOR_FILLING_PES_GELAP.webp",
+      "bytes": 196022,
+      "sha256": "2fb7532a9df683a52164c07093b5a4518748c3d32f05e6a14d0bf487450b4551"
+    },
+    {
+      "path": "asset/contact/contact-v2.css",
+      "bytes": 3701,
+      "sha256": "c8cf4212d58938aa0d02d7c476b06bef1d8693b8b6b24b48b6c73f6d0aaf1338"
+    },
+    {
+      "path": "asset/favicon-32.png",
+      "bytes": 1150,
+      "sha256": "8334335dde1e923b34b8f2a1ac991e1bd5757513ea5f694617ccc908c27ab68e"
+    },
+    {
+      "path": "asset/favicon-512.png",
+      "bytes": 55970,
+      "sha256": "b1c85ee00f6f4da3111f82f1bc11311e5eb29a3831318a127bccb3f6f21a9d99"
+    },
+    {
+      "path": "asset/favicon.ico",
+      "bytes": 10116,
+      "sha256": "ff76a3424ad805412c501e98581889fb069ccb8c90ba7cec184b08ac03236f1c"
+    },
+    {
+      "path": "asset/GAMBAR CHAR KOAY TEOW.png",
+      "bytes": 2668094,
+      "sha256": "6a2ac4682a2f08c08e038650eb8ca6c8d0195a13e0e74cfde4c5140895545b77"
+    },
+    {
+      "path": "asset/home/MDEE_HOME_01_COOKING_MIXER.webp",
+      "bytes": 258132,
+      "sha256": "baccd2d9216f3078d39be7ffeb4c57678fd9b5a3e3334220b532e5444553a6a2"
+    },
+    {
+      "path": "asset/home/MDEE_HOME_02_FILLING_250G.webp",
+      "bytes": 174310,
+      "sha256": "8ed406ecee68f1c9945a51d6f66f84d9b8913d5070ddbf3d88b73d7d4896d654"
+    },
+    {
+      "path": "asset/home/MDEE_HOME_03_CKT_PASTE_250G_1KG.webp",
+      "bytes": 190976,
+      "sha256": "010b622768615500d2cca20fb7acd7aab431aea690ca5f0c512b8b36adc385bc"
+    },
+    {
+      "path": "asset/icons/anise.png",
+      "bytes": 23519,
+      "sha256": "4343f57727fcc0780a325fa0c53cd644e2befb2d09a43c3036500b0d5cec3129"
+    },
+    {
+      "path": "asset/icons/bottle-up.png",
+      "bytes": 13584,
+      "sha256": "c185f4c00f9944df7ae7af599427675c366f89dc7c019c396e1df36ccdf0d5e5"
+    },
+    {
+      "path": "asset/icons/chilli.png",
+      "bytes": 18859,
+      "sha256": "e184f5d1dffa22d1fa7d0827a511cbf54cdcedd0e933849178a94bc939f4af76"
+    },
+    {
+      "path": "asset/icons/clock.png",
+      "bytes": 27413,
+      "sha256": "f3e6b7127de340c25275d665a2a219205373920031d5281768c3934b2baad8b5"
+    },
+    {
+      "path": "asset/icons/color-dark/clock.png",
+      "bytes": 40070,
+      "sha256": "7c3a0f732e59869cfa07cadbd57c7ff61dcfe1e517ded4e5dc2864b65f1736e7"
+    },
+    {
+      "path": "asset/icons/color-dark/prawn.png",
+      "bytes": 34645,
+      "sha256": "e6378c311d2078d603f1b0de97cb2baa65e31fdee7461d15e0f63feb41f12bac"
+    },
+    {
+      "path": "asset/icons/color-dark/wok.png",
+      "bytes": 26700,
+      "sha256": "a4d526b3e78bdd3097c11eeb914feec0477dd827cd68c384f56ded4e04eb1a92"
+    },
+    {
+      "path": "asset/icons/color/bottle-up.png",
+      "bytes": 22909,
+      "sha256": "c92c2a574bf6581e6a65dc16e7228a5ae2a4d01d44ea1075c5961b85a1084e3b"
+    },
+    {
+      "path": "asset/icons/color/chilli.png",
+      "bytes": 30796,
+      "sha256": "10f833db3de8a83d5978ee6bbfc82ef12985152eb5e03cd0b069209ed57b6445"
+    },
+    {
+      "path": "asset/icons/color/clock.png",
+      "bytes": 42882,
+      "sha256": "3860998e8f9bc81ac5a6f6cb6d6a7cebf070d8f448a1166b5621391453181374"
+    },
+    {
+      "path": "asset/icons/color/mortar.png",
+      "bytes": 26418,
+      "sha256": "f2f2d422b191a703c06d068b0546de863b206800c0e49d3d621612ed745a0c71"
+    },
+    {
+      "path": "asset/icons/color/no-seasoning.png",
+      "bytes": 29483,
+      "sha256": "3c25b40bb4eadfdc5fe20529da4635c92b81ca1af0988323231d4d1150d07478"
+    },
+    {
+      "path": "asset/icons/color/penang-flag.png",
+      "bytes": 15686,
+      "sha256": "aed98196769276b6ee205b797d0639cfdddbc957f68c2cffaa78eebd686562f5"
+    },
+    {
+      "path": "asset/icons/color/prawn.png",
+      "bytes": 35915,
+      "sha256": "ef4aa7fb0b0894468613e392836e1f73eff470dbbfbdc2100d37be60a911c212"
+    },
+    {
+      "path": "asset/icons/color/wok.png",
+      "bytes": 27775,
+      "sha256": "f46e3409a1e6667693db3af983f6a2c4136f22e045e6f294c81eccc2f983ad9a"
+    },
+    {
+      "path": "asset/icons/corner-1.png",
+      "bytes": 16660,
+      "sha256": "fdd2f324047a8473838fd9a81a0144867d42525a8a8500601b5dea1c45d3c134"
+    },
+    {
+      "path": "asset/icons/corner-2.png",
+      "bytes": 21720,
+      "sha256": "0f01e67fb404042ecd81b2857080b530246675578e0dfd1b581a732b7721230f"
+    },
+    {
+      "path": "asset/icons/corner-3.png",
+      "bytes": 15533,
+      "sha256": "43841f0f0439dfb5f63b61be94e8954a4e9cf7ac27561bcc6fa7068c19bf0e31"
+    },
+    {
+      "path": "asset/icons/corner-4.png",
+      "bytes": 20262,
+      "sha256": "4c3e2d71cf52d1271f6b6580b7ff0e4dfa977a4d4dc1d92abee0d3d8132150f3"
+    },
+    {
+      "path": "asset/icons/garlic.png",
+      "bytes": 25618,
+      "sha256": "fdf9ed32f5195e297e536492e03865114cb238bb5dfd4eaa946ec3b8adf2b67c"
+    },
+    {
+      "path": "asset/icons/halal.png",
+      "bytes": 27695,
+      "sha256": "76748dc9f142c131f62ecd791651e37998088a19dbb3002fe333c3a6cee9f888"
+    },
+    {
+      "path": "asset/icons/hibiscus.png",
+      "bytes": 27900,
+      "sha256": "e10aa74b0e4fb395dd4b948922038bc93fb0795bcdbaf967a2e9cbaa244e0ef8"
+    },
+    {
+      "path": "asset/icons/lemongrass.png",
+      "bytes": 22633,
+      "sha256": "d5094667ef954893ab49cf950526826592b70a4c1f2a9b8407115d9598bf5b77"
+    },
+    {
+      "path": "asset/icons/mesti.png",
+      "bytes": 12756,
+      "sha256": "3edd1ee9ad43c358e9249d51a4d2793b632bfeb25381ef65e53f26a3c8592144"
+    },
+    {
+      "path": "asset/icons/mortar.png",
+      "bytes": 16206,
+      "sha256": "091d2cfa696bf9b813202cabc8bf041be6c2a26a07da4731898db46d2105982f"
+    },
+    {
+      "path": "asset/icons/pandan.png",
+      "bytes": 26958,
+      "sha256": "6a453735b59a68f54f1ae5ee1815b3f662a33501b66bb5dc0a5b9090c386716e"
+    },
+    {
+      "path": "asset/icons/penang-flag.png",
+      "bytes": 7629,
+      "sha256": "fecc00d158d679eac1ea9e5df3a16796a76d120d00bb2a45b38ec16babbf2b4f"
+    },
+    {
+      "path": "asset/icons/recipe-book.png",
+      "bytes": 18441,
+      "sha256": "1a7d32155ff0eb64264a9f3fa065663a447b800265c6ba6870b8074d1d8a6557"
+    },
+    {
+      "path": "asset/icons/shop.png",
+      "bytes": 14197,
+      "sha256": "52a3bc24460492446a219f3fddba5424028c36876a8f3ca50e580af618e1fd34"
+    },
+    {
+      "path": "asset/icons/spice-tile-dark.png",
+      "bytes": 16909,
+      "sha256": "1de131bfa733399dc53e8b0f1ce9aeb9e69fd58ddbb154f815feb561f405884c"
+    },
+    {
+      "path": "asset/icons/spice-tile-light.png",
+      "bytes": 16029,
+      "sha256": "0be5861b7516d2d45bd8f9451af55d93ac49de8f1b9daa1a2ba769ce45e0901e"
+    },
+    {
+      "path": "asset/icons/wok.png",
+      "bytes": 17146,
+      "sha256": "58416978240be89fe8a816da7b52d3a3e57381773e17b7406a02868bb3e5e207"
+    },
+    {
+      "path": "asset/logo-web.png",
+      "bytes": 83764,
+      "sha256": "574ad2a3d6a6d9c04a6cfb0fd36afa7a64296e72ace4672625f812429a07f962"
+    },
+    {
+      "path": "asset/mdee-analytics.css",
+      "bytes": 2308,
+      "sha256": "bc2b3818fb8099f7bf0ca9b3d67ef076982df367cc2034f75019e15442a76400"
+    },
+    {
+      "path": "asset/mdee-analytics.js",
+      "bytes": 7874,
+      "sha256": "2ead770966198ede5bb25d56860f6963b0836e226cdeaa0d37521e6d53748436"
+    },
+    {
+      "path": "asset/og-image.jpg",
+      "bytes": 138849,
+      "sha256": "6d97dcf276f3acb872e48199e3dca100dfee772c54d2c46dbd807dc92cd2156e"
+    },
+    {
+      "path": "asset/products/combo-ckt-mgm-250g-tiktok.jpg",
+      "bytes": 197232,
+      "sha256": "2fe613357b1bd89d29a8c5f858c5773397d0ce4685b809ca5af3e4f394407ceb"
+    },
+    {
+      "path": "asset/products/combo-pes-ckt-1kg-2botol.webp",
+      "bytes": 208712,
+      "sha256": "752396e8fe6b3ac1812e6a3fcbba31fb4644bc52eedec050cdf59b728451f396"
+    },
+    {
+      "path": "asset/products/combo-pes-ckt-250g-2botol.webp",
+      "bytes": 212134,
+      "sha256": "d834574cd99da26e7f2ced6583170a5c0535f506f036059098386c782409f81f"
+    },
+    {
+      "path": "asset/products/combo-pes-mgm-1kg-2botol-tiktok.webp",
+      "bytes": 78416,
+      "sha256": "fb83eec2b07fb68317e1fe6b2e8d67a86c1a7b6b17ea7ecf03475b700b4efc2c"
+    },
+    {
+      "path": "asset/products/combo-pes-mgm-250g-2botol-tiktok.webp",
+      "bytes": 66006,
+      "sha256": "8cdcec38e514f67a7b879e2af553854c56a8eee27f2a7adea10ec7bab0feb790"
+    },
+    {
+      "path": "asset/products/combo-sos-ckt-350g-2botol.webp",
+      "bytes": 212752,
+      "sha256": "92a86f401a4287d8813f9cb9f902bbc67c67452ae1395f1b7616c1e8892c387a"
+    },
+    {
+      "path": "asset/products/combo-sos-mgm-350g-2botol.webp",
+      "bytes": 211382,
+      "sha256": "34eeddde12675459a406aef867b7a14bbd6298da8e86f63b8d02c82be5b6461b"
+    },
+    {
+      "path": "asset/products/perencah-ckt-24x45g-shopee.jpg",
+      "bytes": 1467047,
+      "sha256": "d78d3b9d9edf206c55659fea60a801f83566f34e1eb316245a9af0646cb9b37b"
+    },
+    {
+      "path": "asset/products/perencah-ckt-3x45g-shopee.jpg",
+      "bytes": 751095,
+      "sha256": "ca39d75d710e9e510bf8a7d1ac4df39aa2f1bc3a6c99bc4cc633861783b487ca"
+    },
+    {
+      "path": "asset/products/perencah-mgm-24x45g-shopee.jpg",
+      "bytes": 1361632,
+      "sha256": "1a7d9caa4dd534b32e0e854935ca67442262ebf0e3e10ce39a0b7d24f08d49fc"
+    },
+    {
+      "path": "asset/products/perencah-mgm-3x45g-shopee.jpg",
+      "bytes": 748733,
+      "sha256": "7d9f41e59d3d74ce23f9bb75ff03596c6a64727864aec151c57c0c0b69049057"
+    },
+    {
+      "path": "asset/products/perencah-ngk-24x45g-shopee.jpg",
+      "bytes": 1308861,
+      "sha256": "c1381b2765715a67ea8dbc91d73e58f0096cd50b2901db3ee9e2881ec1e6cd2c"
+    },
+    {
+      "path": "asset/products/perencah-ngk-3x45g-shopee.jpg",
+      "bytes": 710000,
+      "sha256": "1d4b2274686b5ed21886f4a45f07e8e156c46a4c5bbb2aa75151845a25a3f898"
+    },
+    {
+      "path": "asset/products/pes-ckt-1kg-bottle-tiktok.webp",
+      "bytes": 56188,
+      "sha256": "65be800cec0ea99bbe5b9d2de1adad0c51cef6de7ab2dae92f053b281c6d30aa"
+    },
+    {
+      "path": "asset/products/pes-ckt-250g-tiktok.webp",
+      "bytes": 52994,
+      "sha256": "4c98fbf4d91b7f31dc55476b415424c751b7ce37fb99e2a6ffcf133378901e90"
+    },
+    {
+      "path": "asset/products/pes-mgm-250g-tiktok.webp",
+      "bytes": 48456,
+      "sha256": "0bbd9b3bc28c933a6c3c92320fdebc73788e1a87b88eeca8b67bfdd5e92836d3"
+    },
+    {
+      "path": "asset/recipes/MDEE_RECIPES_NGK_HIDANGAN.webp",
+      "bytes": 318272,
+      "sha256": "01ba98f851c92bed05e534da29fde54b013566e8779e5db1c79d2c8572fc6ce6"
+    },
+    {
+      "path": "asset/recipes/MDEE_RECIPES_SAMBAL_HIDANGAN.webp",
+      "bytes": 298480,
+      "sha256": "7007688a0e6186d65ca22d5a4d6ddc32bed0b54787f41944d1effe84d2d2fe6e"
+    },
+    {
+      "path": "asset/recipes/mi-goreng-mamak-foto-rujukan.webp",
+      "bytes": 159902,
+      "sha256": "864445e66fbb64c0822616554881b528cda058c74596fc8c20068f99641c39a4"
+    },
+    {
+      "path": "asset/site-footer.css",
+      "bytes": 2509,
+      "sha256": "78321f45371072e392bf5ea7f95259f07abe19b5906cc0cedb7e6e72d2487cfb"
+    },
+    {
+      "path": "asset/step masak pes ckt.png",
+      "bytes": 2350519,
+      "sha256": "3da987ed6526a0eb5cf2173e1e5600b80c5ecc580746b234d9bb31ecf7381a57"
+    },
+    {
+      "path": "asset/STEP MASAK SOS CHARC KOAY TEOW.png",
+      "bytes": 2898049,
+      "sha256": "9e3e75dcccbd9c20f6406de9a8a7a7e261f4d61174332a287ae1720e46bd4bf9"
+    },
+    {
+      "path": "asset/story/a_high_detail_appetizing_food_photography_layout.png",
+      "bytes": 2890598,
+      "sha256": "7320e2f7a629ee18133458fd04f8fee9a0ea118dd53ed0c4b355d92ad6502891"
+    },
+    {
+      "path": "asset/story/founder-rosidi.png",
+      "bytes": 2225081,
+      "sha256": "004f0d445922360fec967fe78134ce5ecc229d9dccf3861b325979add1576616"
+    },
+    {
+      "path": "asset/story/IRFAN_PORTRAIT_APPROVED.webp",
+      "bytes": 98612,
+      "sha256": "95858e5bbfba1b4b1db232fde5bf671232db722489b9b09fa5b09539ee2f4d93"
+    },
+    {
+      "path": "asset/story/mdee_hawker_01_char_koay_teow.webp",
+      "bytes": 84412,
+      "sha256": "fa14bddc6ee3c6e97af4d9d1f71cec2b5757e8c8120977bd1d3baf493f9fc32a"
+    },
+    {
+      "path": "asset/story/mdee_hawker_02_mi_goreng_mamak.webp",
+      "bytes": 37000,
+      "sha256": "718e77c9940a7a5f3551751b99dd078fed3af6871a8b2ca2d49f1ea199d5f5b5"
+    },
+    {
+      "path": "asset/story/mdee_hawker_03_bahan_ramuan.webp",
+      "bytes": 114018,
+      "sha256": "4d985da27da1b0ede88a4ec11f35d948c21a9ef361e80ad096b2916c38d5f4db"
+    },
+    {
+      "path": "asset/story/mdee_our_story_hot_noodles.webp",
+      "bytes": 67566,
+      "sha256": "d04c483958119ffcbbdc7c6ad960b486ce00e0ed628a3fc6d6c82492072804c8"
+    },
+    {
+      "path": "asset/story/mdee_our_story_ingredients.webp",
+      "bytes": 79798,
+      "sha256": "4690fb838414b13252dafc86606c768d2de1584099b1a00713ba0fa6762d7b15"
+    },
+    {
+      "path": "asset/story/mdee-sauces-factory-kitchen.png",
+      "bytes": 2474297,
+      "sha256": "881f4727736bf7979a28bcb8f452deaa9a15fc185ab4347ffc830f2858ae4720"
+    },
+    {
+      "path": "contact.html",
+      "bytes": 88352,
+      "sha256": "a5568aec796ac782a49673701887df5f92daff93947d0ee4c0612f63e27cb1ae"
+    },
+    {
+      "path": "home-shop.html",
+      "bytes": 159691,
+      "sha256": "dc20a8f5f0e4b859123d4ea9b1989bbd2fddec4ec78e2b479423fd3e300425d9"
+    },
+    {
+      "path": "how-it-works.html",
+      "bytes": 93829,
+      "sha256": "c191825f972d8b3da17252eff624aea2642d38e88e99744fe9d1623c25d01448"
+    },
+    {
+      "path": "index.html",
+      "bytes": 113448,
+      "sha256": "010bd48c2fb90183339c845de8b215615466cbd5a808b0e57c88d58759b5ecbe"
+    },
+    {
+      "path": "mi-goreng-mamak.html",
+      "bytes": 12361,
+      "sha256": "66491dabb4fe22d98efe7acddb125eade25a35ff0a3dd2e30e4af8552678d19c"
+    },
+    {
+      "path": "nasi-goreng-kampung.html",
+      "bytes": 12623,
+      "sha256": "5a6b96c4ae58406ab2713cd26946002b0597fbd0f1eded420a68a5e31d4da1a2"
+    },
+    {
+      "path": "our-story.html",
+      "bytes": 89647,
+      "sha256": "2bbf2a7051ed3cc8f8c3c68b70f6c50dc6832c32559ea628a7d666751651fd3d"
+    },
+    {
+      "path": "privacy.html",
+      "bytes": 16896,
+      "sha256": "ce4ee7c8dd4718a9d3a673c64c6f715f5c434f504bab9d1bf2322fe9518384a3"
+    },
+    {
+      "path": "recipes.html",
+      "bytes": 101383,
+      "sha256": "57a4b355f909f2a23866e236b5e2114e1aa9c142748d8c4ec20eb61b853bba16"
+    }
+  ],
+  "gitLfFiles": [
+    {
+      "path": "asset/contact/contact-v2.css",
+      "bytes": 3657,
+      "sha256": "58fa4e093942d22c70ac2487114772c38ecadfee1445d5b8ea7e455ed9580168"
+    },
+    {
+      "path": "asset/mdee-analytics.css",
+      "bytes": 2289,
+      "sha256": "fe1b2dae1225a15150ae72898b13a07b02b49cb411bcfb9b251bad56d4832033"
+    },
+    {
+      "path": "asset/mdee-analytics.js",
+      "bytes": 7714,
+      "sha256": "d02c6c901beaa0c2d5a2a427f5d6486ff906a82a5c2559cede3afd4158aa8565"
+    },
+    {
+      "path": "asset/site-footer.css",
+      "bytes": 2482,
+      "sha256": "e9b44c5322730cffbd578581acbc48f91f941672560117fdd9febdee908ddc06"
+    },
+    {
+      "path": "contact.html",
+      "bytes": 86880,
+      "sha256": "675fd10064da1bd7fd9013bb7d94240d961fb69116bce5890d0012d9b7229caf"
+    },
+    {
+      "path": "home-shop.html",
+      "bytes": 157314,
+      "sha256": "4663064c96ddf833eacc85e7125873519e0353ba27df39327de70b849260f81c"
+    },
+    {
+      "path": "how-it-works.html",
+      "bytes": 92155,
+      "sha256": "c6344f871c6aa856de93fecccb13b04c876be6a993e85c0e89c482b49c68276e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 111462,
+      "sha256": "5b551cc8ac95a2479b194333136778c77755a26587eb336f89a566aba73c115a"
+    },
+    {
+      "path": "mi-goreng-mamak.html",
+      "bytes": 12263,
+      "sha256": "efa7865deeb8f5a3a1982f325c10f9af629a728450153b0cb0272cac2e33b3bc"
+    },
+    {
+      "path": "nasi-goreng-kampung.html",
+      "bytes": 12526,
+      "sha256": "cef4bcf2d7249c5e43fef9f8d697af69b48b6b1080ba23c4a38a08a138ee5f85"
+    },
+    {
+      "path": "our-story.html",
+      "bytes": 88315,
+      "sha256": "96a505cd17dd1c57d4dc765ba3078d82ee4602006a22ce44789db59f792dbc08"
+    },
+    {
+      "path": "privacy.html",
+      "bytes": 16826,
+      "sha256": "4031ef60b3dff0119af285855c0b59797c0f8464180cda92a0cb6b46dedc79a2"
+    },
+    {
+      "path": "recipes.html",
+      "bytes": 99653,
+      "sha256": "982010d3257b81bc66a3bf421ddf7be447fbd83905242fa1bc3c8786becc8962"
+    }
+  ]
+}
