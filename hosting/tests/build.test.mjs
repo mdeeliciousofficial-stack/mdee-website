@@ -113,7 +113,7 @@ test('source and output directory junctions/symlinks are rejected without touchi
   fs.writeFileSync(path.join(dir, 'index.html'), '<img src="asset/linked/secret.png">');
   assert.throws(() => build(dir), /Symlink/);
   fs.writeFileSync(path.join(dir, 'index.html'), '<!doctype html>');
-  fs.rmdirSync(path.join(dir, 'asset/linked'));
+  fs.rmSync(path.join(dir, 'asset/linked'), { recursive: true, force: true });
   pinFixture(dir);
   fs.symlinkSync(outside, path.join(dir, 'dist'), 'junction');
   assert.throws(() => build(dir), /Symlink/);
