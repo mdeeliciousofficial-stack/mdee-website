@@ -1,0 +1,31 @@
+# LOCAL EXAMPLE ONLY. No production resource IDs or routes.
+name = "mdee-visitor-counter-local"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+[vars]
+# Writes require the exact string "true"; otherwise valid visit POSTs return 423.
+COUNTER_WRITES_ENABLED = "false"
+# Fail closed by default. Enable ONLY in a separately reviewed QA configuration.
+COUNTER_PUBLIC_ENABLED = "false"
+COUNTER_ENVIRONMENT = "qa"
+COUNTER_ALLOWED_ORIGINS = '["http://localhost:4321","http://127.0.0.1:4321"]'
+# Aggregate best-effort per-isolate fixed-minute limit (1..1000), not global/bot-proof.
+# Includes allowed-origin preflights and errors. No client identifiers are collected.
+COUNTER_PUBLIC_REQUESTS_PER_MINUTE = "120"
+# Production lists may contain ONLY https://www.mdeelicious.com and/or
+# https://mdeelicious.com; never mix QA loopback origins with production.
+# CORS is not authentication. Public routes never use COUNTER_TOKEN;
+# keep that secret server-side for the unchanged private routes.
+
+[observability]
+enabled = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "visitor-counter-local"
+# Explicit all-zero dummy UUID for local-only development; never a live DB ID.
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

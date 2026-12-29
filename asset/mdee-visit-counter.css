@@ -1,0 +1,6 @@
+/* Scoped footer addition; no changes to analytics or original footer rules. */
+.mdee-footer-consistent .mdee-visit-counter{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:18px 0 0;padding:12px 16px;border:1px solid #ead8cb;border-radius:8px;background:#f5eadb;color:#4a1014;width:fit-content;max-width:100%;box-sizing:border-box;font-size:14px;line-height:1.6}
+.mdee-footer-consistent .mdee-visit-counter-value{font-size:21px;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.mdee-footer-consistent .mdee-visit-counter-note{flex-basis:100%;color:#6b4543;font-size:12px}
+.mdee-footer-consistent [data-mdee-visit-stale]::after{content:' (terakhir disahkan; kemas kini tidak tersedia)';font-size:12px;font-weight:400}
+@media(max-width:599px){.mdee-footer-consistent .mdee-visit-counter{width:100%;padding:12px;gap:6px 10px}.mdee-footer-consistent .mdee-visit-counter-value{font-size:20px}}

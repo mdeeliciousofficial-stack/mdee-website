@@ -30,15 +30,15 @@ test('pinned baseline allowlist, SHA-256 hashes and Free limits', async () => {
   const { build } = await import('../build.mjs');
   const report = build(root);
   const baseline = JSON.parse(fs.readFileSync(path.join(root, 'hosting/public-manifest.json')));
-  assert.equal(baseline.sourceCommit, '70668fedc04390b66ab946debeb3fe8a9326cc8c');
-  assert.equal(baseline.gitLfFiles.length, 13, 'pin Git LF checkout variants for cross-platform CI');
+  assert.equal(baseline.sourceCommit, '4d07f47c911efc7e377325302c09333a495fafc9');
+  assert.equal(baseline.gitLfFiles.length, 16, 'pin Git LF checkout variants for cross-platform CI');
   const expected = baseline.files.map(f => {
     const actual = report.files.find(item => item.path === f.path);
     return baseline.gitLfFiles.find(variant => variant.path === f.path && variant.sha256 === actual?.sha256) || f;
   });
   assert.deepEqual(report.files, expected);
-  assert.equal(report.sourceFiles, 99);
-  assert.equal(report.outputFiles, 101);
+  assert.equal(report.sourceFiles, 102);
+  assert.equal(report.outputFiles, 104);
   assert(report.outputFiles < 20000);
   assert(report.maxAssetBytes <= 25 * 1024 * 1024);
   for (const file of report.files) assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root, 'dist', file.path))).digest('hex'), file.sha256);
