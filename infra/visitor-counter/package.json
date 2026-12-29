@@ -1,0 +1,1 @@
+{"name":"mdee-visitor-counter-local","private":true,"type":"module","scripts":{"test":"node --test ../../tests/counter-backend.test.mjs ../../tests/counter-public-backend.test.mjs ../../tests/counter-integration.test.mjs ../../tests/counter-client.test.cjs ../../tests/counter-proxy.test.cjs"},"devDependencies":{"miniflare":"5.20261208.1"}}

@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "70668fedc04390b66ab946debeb3fe8a9326cc8c",
+  "sourceCommit": "4d07f47c911efc7e377325302c09333a495fafc9",
   "files": [
     {
       "path": "asset/1 BOTOL PES NGK 250G - CHATGPT 2.png",
@@ -292,6 +292,21 @@
       "sha256": "2ead770966198ede5bb25d56860f6963b0836e226cdeaa0d37521e6d53748436"
     },
     {
+      "path": "asset/mdee-visit-counter-config.js",
+      "bytes": 786,
+      "sha256": "c36421988d7d7e0e28a08520fbc23aef6a0edb887b60570662dcdaa46ecee4d1"
+    },
+    {
+      "path": "asset/mdee-visit-counter.css",
+      "bytes": 938,
+      "sha256": "555822fa2c970382bb68d2593ab4db90462c634f428819654ade0cd03ae6b4fb"
+    },
+    {
+      "path": "asset/mdee-visit-counter.js",
+      "bytes": 6175,
+      "sha256": "509f7709d8355fed008de59ead88829940b3b16bdc6eb19c513f9fe6854a68c6"
+    },
+    {
       "path": "asset/og-image.jpg",
       "bytes": 138849,
       "sha256": "6d97dcf276f3acb872e48199e3dca100dfee772c54d2c46dbd807dc92cd2156e"
@@ -453,48 +468,48 @@
     },
     {
       "path": "contact.html",
-      "bytes": 88352,
-      "sha256": "a5568aec796ac782a49673701887df5f92daff93947d0ee4c0612f63e27cb1ae"
+      "bytes": 88957,
+      "sha256": "df1421e1a836eb99aeb51cb5b279b6a03be21e624e8163f93d678043c009f8f9"
     },
     {
       "path": "home-shop.html",
-      "bytes": 159691,
-      "sha256": "dc20a8f5f0e4b859123d4ea9b1989bbd2fddec4ec78e2b479423fd3e300425d9"
+      "bytes": 160296,
+      "sha256": "b7eefa15366f95d94446432b644ad231cf647d4c51ae6f89b518c37ddd28852e"
     },
     {
       "path": "how-it-works.html",
-      "bytes": 93829,
-      "sha256": "c191825f972d8b3da17252eff624aea2642d38e88e99744fe9d1623c25d01448"
+      "bytes": 94434,
+      "sha256": "7688fa479dba6e976efc156b23bdb98f658785b300ed9fcca564da60296d5ec7"
     },
     {
       "path": "index.html",
-      "bytes": 113448,
-      "sha256": "010bd48c2fb90183339c845de8b215615466cbd5a808b0e57c88d58759b5ecbe"
+      "bytes": 114053,
+      "sha256": "069df8d3201d311a728b36aab8b59f268793866100226447e24f19f921be90d4"
     },
     {
       "path": "mi-goreng-mamak.html",
-      "bytes": 12361,
-      "sha256": "66491dabb4fe22d98efe7acddb125eade25a35ff0a3dd2e30e4af8552678d19c"
+      "bytes": 12966,
+      "sha256": "9dbdeeabd8b5807937f3df3210372f2d27f4cdc1bfbd247b1a9d7a6a4c3dbb56"
     },
     {
       "path": "nasi-goreng-kampung.html",
-      "bytes": 12623,
-      "sha256": "5a6b96c4ae58406ab2713cd26946002b0597fbd0f1eded420a68a5e31d4da1a2"
+      "bytes": 13228,
+      "sha256": "e31aeb21310c50c4bfce87515089c7c418dce3a7a1fb8a3058e45c5abc5cdd7a"
     },
     {
       "path": "our-story.html",
-      "bytes": 89647,
-      "sha256": "2bbf2a7051ed3cc8f8c3c68b70f6c50dc6832c32559ea628a7d666751651fd3d"
+      "bytes": 90252,
+      "sha256": "c5387224bef8d3329313126ef740c9f576706f1f7862118fc9992b861153fee0"
     },
     {
       "path": "privacy.html",
-      "bytes": 16896,
-      "sha256": "ce4ee7c8dd4718a9d3a673c64c6f715f5c434f504bab9d1bf2322fe9518384a3"
+      "bytes": 22633,
+      "sha256": "0bb76e85dffc628f0ad0a80e6c679ec8eca7cf86fc95295b7860d7a707cb43c6"
     },
     {
       "path": "recipes.html",
-      "bytes": 101383,
-      "sha256": "57a4b355f909f2a23866e236b5e2114e1aa9c142748d8c4ec20eb61b853bba16"
+      "bytes": 101988,
+      "sha256": "6b2844f3b9759655afb44a1dbab9288694e14a94e2fcc254f64cf8b85f1411fa"
     }
   ],
   "gitLfFiles": [
@@ -514,54 +529,71 @@
       "sha256": "d02c6c901beaa0c2d5a2a427f5d6486ff906a82a5c2559cede3afd4158aa8565"
     },
     {
+      "path": "asset/mdee-visit-counter-config.js",
+      "bytes": 775,
+      "sha256": "cbddefd7d69d9a04317bb1589e1723cd67e150842f55844c1fc33b49c67049fd"
+    },
+    {
+      "path": "asset/mdee-visit-counter.css",
+      "bytes": 932,
+      "sha256": "ebe69b12bb97e87ef9ef5e3fdc69cf6d2f6747ddf48db6d30390d1657590a29a"
+    },
+    {
+      "path": "asset/mdee-visit-counter.js",
+      "bytes": 6084,
+      "sha256": "5a52046a9bdb39d81cae5737c9839b32d1088db1b2900738ddd230c3afdc333d"
+    },
+    {
       "path": "asset/site-footer.css",
       "bytes": 2482,
       "sha256": "e9b44c5322730cffbd578581acbc48f91f941672560117fdd9febdee908ddc06"
     },
     {
       "path": "contact.html",
-      "bytes": 86880,
-      "sha256": "675fd10064da1bd7fd9013bb7d94240d961fb69116bce5890d0012d9b7229caf"
+      "bytes": 87480,
+      "sha256": "f2722ae85ab5c6ef6f784b0afb443f3cc8a90961cb29afc6755d40411549625d"
     },
     {
       "path": "home-shop.html",
-      "bytes": 157314,
-      "sha256": "4663064c96ddf833eacc85e7125873519e0353ba27df39327de70b849260f81c"
+      "bytes": 157914,
+      "sha256": "e03545c311bc1b4d4939b5c15ee7ec3e708640d50e888b2abc4aeaf8cafa2735"
     },
     {
       "path": "how-it-works.html",
-      "bytes": 92155,
-      "sha256": "c6344f871c6aa856de93fecccb13b04c876be6a993e85c0e89c482b49c68276e"
+      "bytes": 92755,
+      "sha256": "eeb34065ce9b9bc5e35a3a40df673d453e8654774b2b662074d387a89713c664"
     },
     {
       "path": "index.html",
-      "bytes": 111462,
-      "sha256": "5b551cc8ac95a2479b194333136778c77755a26587eb336f89a566aba73c115a"
+      "bytes": 112062,
+      "sha256": "61987d10957a8c621fb9f37fd596bfbc96274dd76a9858e799c0fe7d4c6ff988"
     },
     {
       "path": "mi-goreng-mamak.html",
-      "bytes": 12263,
-      "sha256": "efa7865deeb8f5a3a1982f325c10f9af629a728450153b0cb0272cac2e33b3bc"
+      "bytes": 12863,
+      "sha256": "a05754c89f386fdba41ea5c32b34fac890301b0a95cc8bacdabe3533531efd12"
     },
     {
       "path": "nasi-goreng-kampung.html",
-      "bytes": 12526,
-      "sha256": "cef4bcf2d7249c5e43fef9f8d697af69b48b6b1080ba23c4a38a08a138ee5f85"
+      "bytes": 13126,
+      "sha256": "5d3368ae6ed6b400d129fb4c7cfe6296ae6484738360154b663d736f70f4de3c"
     },
     {
       "path": "our-story.html",
-      "bytes": 88315,
-      "sha256": "96a505cd17dd1c57d4dc765ba3078d82ee4602006a22ce44789db59f792dbc08"
+      "bytes": 88915,
+      "sha256": "4a3b1692aad19127e833c14f07c2829257e5ccaa0a40fb9e35012ddf989dc281"
     },
     {
       "path": "privacy.html",
-      "bytes": 16826,
-      "sha256": "4031ef60b3dff0119af285855c0b59797c0f8464180cda92a0cb6b46dedc79a2"
+      "bytes": 22550,
+      "sha256": "9490c747adff705903cf67cf8347ef305cd493cf1355c5e6be17c0e5714be963"
     },
     {
       "path": "recipes.html",
-      "bytes": 99653,
-      "sha256": "982010d3257b81bc66a3bf421ddf7be447fbd83905242fa1bc3c8786becc8962"
+      "bytes": 100253,
+      "sha256": "f3a0c23b07f1da831fe1faf13792d079e7ff1e74ac6f818dc4ef51d74c5ed312"
     }
-  ]
+  ],
+  "featureCommit": "589d63c3c39a1fca8ad4d36a049455154befd6ba",
+  "reviewScope": "Local disabled Counter v2 draft; parent independent review and publication approval pending"
 }

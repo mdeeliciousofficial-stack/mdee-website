@@ -1,5 +1,11 @@
 # Cloudflare static hosting (hosting-only)
 
+## Local Counter v2 production-preparation draft
+
+The following historical hosting-only baseline describes the original 99-file closure. The uncommitted local preparation branch is based on `4d07f47c911efc7e377325302c09333a495fafc9` and adds only the three counter assets to that closure: **102 source files / 104 output files**, with **16 exact Git-LF variants**. The manifest pins the integrated HTML and assets, not a fabricated original baseline. The production CLI first rejected the unreviewed integration; the refreshed manifest was computed independently from the preserved baseline path set plus three inspected leaf assets, checked against the tracer, and checked against exact Git feature/main blobs. The builder and hosting/Vercel configuration remain unchanged.
+
+Tracked counter mode remains `disabled` with an empty endpoint. This is local preparation only: no commit, push, PR, deployment, Production POST or activation is authorized here. Parent independent review, current browser/Analytics QA and separately approved publication/activation remain gates. The original hosting-only counts and historical verification below do not claim this draft is live.
+
 Baseline: `origin/main` / `70668fedc04390b66ab946debeb3fe8a9326cc8c`.
 Branch: `migration/cloudflare-hosting-preview`.
 
