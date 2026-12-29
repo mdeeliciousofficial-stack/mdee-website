@@ -44,13 +44,17 @@ test('pinned baseline allowlist, SHA-256 hashes and Free limits', async () => {
   for (const file of report.files) assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root, 'dist', file.path))).digest('hex'), file.sha256);
 });
 
-test('Wrangler config is assets only with no production routes or bindings', () => {
+test('Wrangler config is assets only with both approved production custom domains and no bindings', () => {
   const config = JSON.parse(fs.readFileSync(path.join(root, 'wrangler.json')));
   assert.deepEqual(config, {
     name: 'mdeelicious-website-staging', compatibility_date: '2026-12-17',
     workers_dev: true, preview_urls: true, send_metrics: false,
     observability: { enabled: false },
     assets: { directory: './dist', html_handling: 'none', not_found_handling: 'none' },
+    routes: [
+      { pattern: 'mdeelicious.com', zone_name: 'mdeelicious.com', custom_domain: true, enabled: true, previews_enabled: false },
+      { pattern: 'www.mdeelicious.com', zone_name: 'mdeelicious.com', custom_domain: true, enabled: true, previews_enabled: false }
+    ],
     build: { command: 'node hosting/build.mjs' }
   });
 });

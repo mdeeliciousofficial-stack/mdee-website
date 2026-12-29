@@ -10,5 +10,9 @@
     "html_handling": "none",
     "not_found_handling": "none"
   },
+  "routes": [
+    { "pattern": "mdeelicious.com", "zone_name": "mdeelicious.com", "custom_domain": true, "enabled": true, "previews_enabled": false },
+    { "pattern": "www.mdeelicious.com", "zone_name": "mdeelicious.com", "custom_domain": true, "enabled": true, "previews_enabled": false }
+  ],
   "build": { "command": "node hosting/build.mjs" }
 }
