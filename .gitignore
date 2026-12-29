@@ -2,3 +2,8 @@
 .vscode/
 _to_delete/
 Claude outputs/
+
+# Hosting-only generated assets and local Wrangler state
+/dist/
+/.wrangler/
+/node_modules/

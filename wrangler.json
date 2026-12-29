@@ -1,0 +1,14 @@
+{
+  "name": "mdeelicious-website-staging",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "preview_urls": true,
+  "send_metrics": false,
+  "observability": { "enabled": false },
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "build": { "command": "node hosting/build.mjs" }
+}

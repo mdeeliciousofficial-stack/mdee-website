@@ -1,0 +1,68 @@
+# Cloudflare staging packaging (hosting-only)
+
+Baseline: `origin/main` / `70668fedc04390b66ab946debeb3fe8a9326cc8c`.
+Branch: `migration/cloudflare-hosting-preview`.
+
+## Local build and checks
+
+Requires Node.js 22 or later; verified with Node 26.15.1. No npm package or project dependency is needed.
+
+```sh
+node --test hosting/tests/build.test.mjs
+node hosting/build.mjs
+```
+
+The build prints a JSON audit report to stdout (redirect it to a location **outside** this repository for evidence). It never deploys the report. `dist/` and `.wrangler/` are ignored. `hosting/public-manifest.json` pins the reviewed 99-file public allowlist and SHA-256 hashes at the baseline; update it deliberately with an independent dependency audit when website content changes. For 13 text files it additionally pins exact Git LF blob variants because Windows checks them out with CRLF while Linux CI uses LF; no arbitrary normalization is accepted. A simulated LF checkout test verifies both platforms preserve their own source bytes. Both the production build/CLI and tests fail on unreviewed closure additions, removals or changed hashes. The mandatory reviewed manifest is enforced before any output deletion; only its exact primary or LF variant hashes and byte lengths are accepted. The build does not regenerate its own review manifest.
+
+The only entry pages are `index.html`, `home-shop.html`, `recipes.html`, `how-it-works.html`, `our-story.html`, `contact.html`, `mi-goreng-mamak.html`, `nasi-goreng-kampung.html`, and `privacy.html`. The other 90 files are their local asset dependency closure, including CSS imports/URLs, HTML src/href/srcset/inline CSS, and literal local JS asset references. The explicit public metadata asset `asset/og-image.jpg` is also required: six pages use its absolute official-domain URL in OG/Twitter metadata, so it must survive a future domain cutover even though relative HTML attribute tracing does not discover it. HTML and metadata URLs remain unchanged. Other remote resources remain remote and are not fetched, bundled or rewritten. This is a static dependency tracer for the inspected export, not a general JavaScript interpreter; runtime-generated paths or future HTML syntax require a fresh audit.
+
+All 99 original files are copied byte-for-byte. No website HTML, CSS, JavaScript, layout, GA consent code or counter code is edited. Repository files, README, `.git`, `.env`, tests, outputs, internal docs, infra, source maps, templates, screenshots and inactive Webflow pages cannot enter the output. Traversal references, non-regular referenced files and symlinks/junctions fail closed. Only the explicit pages and allowed asset extensions under `asset/` can be copied. Missing/excluded references are reported and cause build/CLI failure, never repaired or silently omitted. The exported read-only `inspect(root)` can produce diagnostic findings without deploying or writing anything. At this baseline there are **zero missing local references and zero excluded references** in the active dependency graph.
+
+Expected output: **101 files** = 99 original public files + hosting-only `_headers` + `_redirects`; 49,960,721 bytes total; largest original asset 3,000,604 bytes. Cloudflare Free limit checks: at most 20,000 files and at most 25 MiB **per asset** (not 25 MiB for the whole site).
+
+The production build first inspects and checks the exact reviewed path set and hashes, then snapshots/re-hashes all source bytes before writing. It only removes the fixed direct child `dist/`, not any caller-supplied path. Output-root junctions/symlinks are rejected; stale files and nested output junctions are removed without following targets. Unreferenced source/private files are untouched and never copied. Invalid inputs leave any previous output untouched and exit nonzero, preventing Wrangler's custom build from proceeding.
+
+## Wrangler configuration and local runtime checks
+
+`wrangler.json` was accepted by Wrangler **4.177.0** with `deploy --dry-run`. Its bundled `config-schema.json` confirms `assets.html_handling: "none"`, `assets.not_found_handling: "none"`, `workers_dev`, `preview_urls`, and `observability.enabled`. There is no Worker entrypoint/code, no bindings (including D1), no account ID, no custom domain, no route, and no production counter. `send_metrics` and observability are disabled.
+
+Use a locally installed Wrangler 4.177.0 CLI or explicitly pin that version when installing tooling **outside this repository**. For example, after installation:
+
+```sh
+node /path/to/wrangler/bin/wrangler.js deploy --dry-run --outdir /outside/repository/dry-run
+node /path/to/wrangler/bin/wrangler.js dev --local --ip 127.0.0.1 --port 8791 --inspector-port 0 --show-interactive-dev-session=false
+# In another shell (POSIX syntax; set the equivalent environment variable on Windows):
+MDEE_LOCAL_URL=http://127.0.0.1:8791 node --test --test-concurrency=1 hosting/tests/*.test.mjs
+```
+
+Keep `--test-concurrency=1` for the combined suite: build tests replace `dist/`, so running the runtime test concurrently can cause transient local asset 500s while files are being recopied. This does not indicate broken source bytes.
+
+The runtime test refuses non-loopback destinations. It sends synthetic Host headers to the **local** Workers runtime, never requests the official website or sends GA traffic. It checks every original file's response SHA-256 across staging and official host simulations; root routing; real 404 status for unknown/extensionless/private/config paths; and staging-only response headers. Without `MDEE_LOCAL_URL`, the runtime test is explicitly skipped, not silently treated as verified. The build tests execute the unchanged analytics script in a networkless VM with granted consent: staging loads no Google tag/dataLayer, while official origins still initialize. This is not a browser or production GA Realtime test.
+
+### Root and 404 behavior
+
+`html_handling: "none"` preserves existing `.html` URLs but does not resolve `/` to `index.html` automatically. The generated `_redirects` contains **only** `/ /index.html 200`, using Cloudflare's supported relative proxying to serve the unchanged home bytes at `/` without a redirect or custom Worker. Existing `.html` requests stay 200; extensionless `/contact` stays 404. No SPA fallback and no custom 404 HTML are necessary: the native no-Worker missing response is a true empty-body 404. `_headers` and `_redirects` are parsed platform metadata and are not publicly served.
+
+## Search and privacy boundaries
+
+The generated `_headers` applies `X-Robots-Tag: noindex, nofollow` to `:worker.:account.workers.dev`, `:project.pages.dev`, and `:branch.:project.pages.dev`. The Workers pattern covers version-prefixed Worker names as well. The official `mdeelicious.com` / `www.mdeelicious.com` hosts inherit **no** noindex header, and the unchanged active pages contain no noindex directive.
+
+**Noindex is not authentication or access control.** A public staging deployment exposes the intentionally packaged website content and asset bytes to anyone who knows or discovers its URL. Before exposing it, the parent/operator must decide whether the owner's public temporary preview approval is sufficient or an independently verified access gate is needed. No access gate is configured by this packaging. Do not describe a workers.dev URL as private. Do not add credentials or internal material to the asset graph.
+
+The existing `asset/mdee-analytics.js` restricts GA startup to exactly `https://www.mdeelicious.com` and `https://mdeelicious.com` plus opt-in. It remains byte-identical. External Maps/CDN/social resources are unchanged; the GA origin gate is not a claim that staging makes no third-party requests.
+
+## GitHub integration handoff — not performed here
+
+Parent chooses Workers versus Pages and owns native Cloudflare UI/account actions. This configuration targets **Workers Static Assets** and only the staging name `mdeelicious-website-staging`; Pages settings are not interchangeable with Wrangler Workers options. For an approved Workers Git connection, select only the migration branch (not `main`), use the repository root, and use `node --test hosting/tests/build.test.mjs && node hosting/build.mjs` for the build. The parent must confirm Cloudflare's production/non-production branch controls and any default deploy commands before saving; a service calling the selected branch its “production branch” must not imply approval to deploy the website's official domain. Pin Wrangler 4.177.0 in any eventual deploy command. No merge/main push, DNS, custom domains, paid resources or counter migration is authorized by this local packaging task.
+
+Real edge deployment, live staging header checks, access control, GitHub integration and provider settings remain parent responsibilities. Local runtime tests are not evidence of a live deployment.
+
+## Official references
+
+- https://developers.cloudflare.com/workers/static-assets/binding/
+- https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/
+- https://developers.cloudflare.com/workers/static-assets/headers/
+- https://developers.cloudflare.com/workers/static-assets/redirects/ (relative proxy status 200)
+- https://developers.cloudflare.com/workers/static-assets/ (no-Worker 404 behavior)
+- https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/
+- https://developers.cloudflare.com/workers/wrangler/configuration/
