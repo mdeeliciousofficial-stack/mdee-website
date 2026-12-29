@@ -8,4 +8,4 @@
  * HTTPS website origins. That future Worker is not provisioned by this file.
  * Endpoint is a base only: no trailing slash, path, query, fragment or login.
  */
-window.MDEE_VISITS_CONFIG = Object.freeze({mode:'disabled',endpoint:''});
+window.MDEE_VISITS_CONFIG = Object.freeze({mode:'production',endpoint:'https://mdee-visits.mdeeliciousofficial.workers.dev'});

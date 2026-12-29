@@ -11,7 +11,10 @@ async function setup(t, overrides = {}, persist) {
   const bindings = { ...defaults, ...overrides };
   for (const key of Object.keys(bindings)) if (bindings[key] === undefined) delete bindings[key];
   // Exercise the actual Worker with a D1 query guard, not a replacement handler.
-  const source = (await readFile(new URL('worker.mjs', base), 'utf8')).replace('async fetch(request, env) {', `async fetch(request, env) {
+  const original = await readFile(new URL('worker.mjs', base), 'utf8');
+  const anchor = 'async fetch(request, env) {';
+  assert.equal(original.split(anchor).length - 1, 1, 'SELECT-only instrumentation must match exactly one Worker fetch anchor');
+  const source = original.replace(anchor, `async fetch(request, env) {
     if (env.TEST_SELECT_ONLY === 'true') {
       const db = env.DB;
       env = { ...env, DB: {

@@ -211,9 +211,28 @@ test('configuration strictly isolates page origins and endpoint environments', a
     assert.equal(f.storage.size,0); assert.equal(f.node.textContent,'Tidak tersedia');
   }
 });
-test('tracked config is disabled and all nine pages load it immediately before counter', () => {
+test('local activation browser fixture has a valid denied-consent expiry expression', () => {
+  const source=fs.readFileSync(path.join(__dirname,'counter_activation_e2e.py'),'utf8');
+  const matches=[...source.matchAll(/expires:(Date\.now\(\)\+[^}]+)}/g)];
+  assert.equal(matches.length,1,'exactly one denied-consent expiry fixture');
+  const expiry=vm.runInNewContext(matches[0][1],{Date:{now:()=>1000}});
+  assert.equal(expiry,1000+24*60*60*1000);
+});
+
+test('tracked production release config pins the endpoint and only two official origins; all nine pages load it before counter', async () => {
   const window={}; vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../asset/mdee-visit-counter-config.js'),'utf8'),{window});
-  assert.equal(window.MDEE_VISITS_CONFIG.mode,'disabled'); assert.equal(window.MDEE_VISITS_CONFIG.endpoint,'');
+  assert.equal(window.MDEE_VISITS_CONFIG.mode,'production'); assert.equal(window.MDEE_VISITS_CONFIG.endpoint,PROD);
+  assert.equal(Object.isFrozen(window.MDEE_VISITS_CONFIG),true);
+  for (const origin of ['https://www.mdeelicious.com','https://mdeelicious.com']) {
+    const f=fixture(window.MDEE_VISITS_CONFIG,origin); await flush();
+    assert.equal(f.calls.length,1); assert.equal(f.calls[0].url,PROD+'/public/total');
+    assert.equal(f.calls[0].method,'GET'); assert.equal(f.storage.size,0);
+    await f.complete(0,false,'false'); assert.equal(f.calls.length,1); assert.equal(f.storage.size,0);
+  }
+  for (const origin of ['http://localhost:8000','https://preview.vercel.app','http://www.mdeelicious.com','https://www.mdeelicious.com.evil.test']) {
+    const f=fixture(window.MDEE_VISITS_CONFIG,origin); await flush();
+    assert.equal(f.calls.length,0); assert.equal(f.storage.size,0);
+  }
   assert.deepEqual(Object.keys(window.MDEE_VISITS_CONFIG).sort(),['endpoint','mode']);
   const pages=['index','home-shop','recipes','how-it-works','our-story','contact','mi-goreng-mamak','nasi-goreng-kampung','privacy'];
   for(const page of pages){const html=fs.readFileSync(path.join(__dirname,'../'+page+'.html'),'utf8');assert.match(html,/<script defer src="\/asset\/mdee-visit-counter-config.js"><\/script>\s*<script defer src="\/asset\/mdee-visit-counter.js"><\/script>/);}
