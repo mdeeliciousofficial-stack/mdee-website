@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const { execFileSync } = require('node:child_process');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
+const { restoreYezza } = require('./yezza-slot.cjs');
 const base = '68deef523de851962363c4e5a8ad91e743575a0d';
 const read = p => fs.readFileSync(path.join(root, p), 'utf8').replace(/\r\n/g, '\n');
 const original = p => execFileSync('git', ['show', `${base}:${p}`], { cwd: root, encoding: 'utf8', maxBuffer: 2e6 }).replace(/\r\n/g, '\n');
@@ -40,6 +41,7 @@ for (const p of pages) test(`${p}: original Halal then MeSTI badges and exact dr
 });
 for (const p of pages) test(`${p}: entire baseline unchanged outside exact approved insertions/action slot`, () => {
   let s = read(p), before = original(p);
+  if (p === 'home-shop.html') s = restoreYezza(s);
   if (p === 'our-story.html') {
     // Subsequent exact owner copy; separate invariant locks every other slot.
     s = s.replace(/<!-- story-legacy-copy-style:start -->[\s\S]*?<!-- story-legacy-copy-style:end -->\n/, '');
@@ -70,7 +72,7 @@ test('protected Counter/GA/hosting/database files unchanged against fixed base (
   const protectedFiles = tracked.filter(p => /^(asset\/mdee-(analytics|visit-counter)|hosting\/|counter\/|db\/|migrations\/|wrangler|vercel\.json)/.test(p) && p !== 'hosting/public-manifest.json');
   for (const p of protectedFiles) {
     const expected = p === 'hosting/tests/build.test.mjs'
-      ? original(p).replace('baseline.gitLfFiles.length, 16,', 'baseline.gitLfFiles.length, 17,').replace('report.sourceFiles, 102)', 'report.sourceFiles, 109)').replace('report.outputFiles, 104)', 'report.outputFiles, 111)')
+      ? original(p).replace('baseline.gitLfFiles.length, 16,', 'baseline.gitLfFiles.length, 17,').replace('report.sourceFiles, 102)', 'report.sourceFiles, 110)').replace('report.outputFiles, 104)', 'report.outputFiles, 112)')
       : original(p);
     assert.equal(read(p), expected, p);
   }

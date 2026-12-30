@@ -402,6 +402,11 @@
       "sha256": "0bbd9b3bc28c933a6c3c92320fdebc73788e1a87b88eeca8b67bfdd5e92836d3"
     },
     {
+      "path": "asset/products/yezza-sambal-tumis-250g.webp",
+      "bytes": 248816,
+      "sha256": "4b8ff8bef980bf5b9c99463d360c0b09ce584c697675d71894046a07dd255a6a"
+    },
+    {
       "path": "asset/recipes/MDEE_RECIPES_NGK_HIDANGAN.webp",
       "bytes": 318272,
       "sha256": "01ba98f851c92bed05e534da29fde54b013566e8779e5db1c79d2c8572fc6ce6"
@@ -508,8 +513,8 @@
     },
     {
       "path": "home-shop.html",
-      "bytes": 161710,
-      "sha256": "357c4d04aa8f82b80f77592219cb77ff2189f5c1e0f8c29bfcff19c5085932d3"
+      "bytes": 163200,
+      "sha256": "3c4a03ab6a0a9cff45bbcbe11e17bcca0143aa352cc1c2b1e9ed110c62770543"
     },
     {
       "path": "how-it-works.html",
@@ -595,8 +600,8 @@
     },
     {
       "path": "home-shop.html",
-      "bytes": 159331,
-      "sha256": "71f4ae62841cdeffa3c3efd8346c972a51f212b35eabeff78316dac560b3320a"
+      "bytes": 160810,
+      "sha256": "be7fac3a0fbbdeafd7e8d9c2f34313d203bf0ac336de85fcfd591833abbd347b"
     },
     {
       "path": "how-it-works.html",

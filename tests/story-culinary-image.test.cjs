@@ -1,5 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..'),base='03023f9885b6fd24e4b7293921b2335db55f557b';
+const {restoreYezza}=require('./yezza-slot.cjs');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/\r\n/g,'\n');
 const original=p=>execFileSync('git',['show',base+':'+p],{cwd:root,encoding:'utf8',maxBuffer:2e6}).replace(/\r\n/g,'\n');
 const tag=s=>s.match(/<img\b[^>]*class="about-image-2"[^>]*>/g);
@@ -29,7 +30,9 @@ test('all existing Our Story text, portraits, factory photos, header/footer/scri
 test('other public pages and protected Counter/GA/social/certification assets unchanged against current main',()=>{
  const m=JSON.parse(original('hosting/public-manifest.json'));
  for(const f of m.files)if(f.path!=='our-story.html'){
-  const b=execFileSync('git',['show',base+':'+f.path],{cwd:root,maxBuffer:30e6});assert.deepEqual(fs.readFileSync(path.join(root,f.path)),b,f.path);
+  const b=execFileSync('git',['show',base+':'+f.path],{cwd:root,maxBuffer:30e6});
+  if(f.path==='home-shop.html')assert.equal(restoreYezza(read(f.path)),b.toString('utf8').replace(/\r\n/g,'\n'),f.path);
+  else assert.deepEqual(fs.readFileSync(path.join(root,f.path)),b,f.path);
  }
  for(const p of ['wrangler.json','vercel.json','hosting/build.mjs'])assert.equal(read(p),original(p),p);
 });

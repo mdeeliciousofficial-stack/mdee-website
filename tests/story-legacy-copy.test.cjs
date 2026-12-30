@@ -1,5 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..'),base='96e9302f6b5c3c7c7267e57851e1113cf1db5da5';
+const {restoreYezza}=require('./yezza-slot.cjs');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/\r\n/g,'\n');
 const original=p=>execFileSync('git',['show',base+':'+p],{cwd:root,encoding:'utf8',maxBuffer:2e6}).replace(/\r\n/g,'\n');
 const slot=s=>s.match(/<div class="about-content">[\s\S]*?<\/div>(?=<div class="about-image-wrap">)/g);
@@ -29,6 +30,10 @@ test('new layout rules preserve fonts/colors and are scoped to the first hero',(
 });
 test('all other public pages, images and service assets remain byte-identical',()=>{
  const m=JSON.parse(original('hosting/public-manifest.json'));
- for(const f of m.files)if(f.path!=='our-story.html')assert.deepEqual(fs.readFileSync(path.join(root,f.path)),execFileSync('git',['show',base+':'+f.path],{cwd:root,maxBuffer:30e6}),f.path);
+ for(const f of m.files)if(f.path!=='our-story.html'){
+  const b=execFileSync('git',['show',base+':'+f.path],{cwd:root,maxBuffer:30e6});
+  if(f.path==='home-shop.html')assert.equal(restoreYezza(read(f.path)),b.toString('utf8').replace(/\r\n/g,'\n'),f.path);
+  else assert.deepEqual(fs.readFileSync(path.join(root,f.path)),b,f.path);
+ }
  for(const p of ['wrangler.json','vercel.json','hosting/build.mjs'])assert.equal(read(p),original(p),p);
 });
