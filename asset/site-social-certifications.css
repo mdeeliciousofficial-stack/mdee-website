@@ -1,0 +1,43 @@
+/* Draft social controls and original certification artwork only. */
+.nav-button-wrap .mdee-header-actions { display: flex; align-items: center; justify-content: flex-end; gap: 14px; min-width: 0; }
+.mdee-header-actions .mdee-social-icons { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.mdee-header-actions .mdee-social-icons > a { order: 0; }
+.mdee-header-actions .nav-wa,
+.mdee-header-actions .nav-social-link,
+.mdee-header-actions .mdee-social-icon { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 44px; width: 44px; height: 44px; min-width: 44px; padding: 0; margin: 0; box-sizing: border-box; border: 1px solid rgba(74,16,20,.25); border-radius: 9px; background: #fbf4ea; color: #4a1014; text-decoration: none; }
+.mdee-header-actions .nav-wa > span { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.mdee-header-actions .nav-wa svg,
+.mdee-header-actions .nav-social-link svg,
+.mdee-header-actions .mdee-social-icon img { display: block; width: 22px; height: 22px; max-width: none; flex: none; }
+.mdee-header-actions .nav-wa:hover,
+.mdee-header-actions .nav-social-link:hover,
+.mdee-header-actions .mdee-social-icon:hover { background: #ead8cb; color: #4a1014; transform: none; opacity: 1; }
+.mdee-header-actions a:focus-visible { outline: 3px solid #ae6850; outline-offset: 3px; }
+.nav-button-wrap .mdee-header-actions > .button-dark.w-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; height: 44px; padding: 0 18px; margin: 0; order: initial; border: 1px solid #4a1014; border-radius: 8px; background: #4a1014; color: #fbf4ea; font-size: 15px; white-space: nowrap; }
+.mdee-footer-consistent .mdee-certifications { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; margin-top: 24px; max-width: 100%; }
+.mdee-footer-consistent .mdee-certification-halal { display: flex; flex-direction: column; align-items: center; width: 146px; flex: 0 0 146px; }
+.mdee-footer-consistent .mdee-certifications .mdee-certification-halal img { display: block; width: 96px; height: auto; max-width: 100%; margin: 0 auto 9px; }
+.mdee-footer-consistent .mdee-certification-mesti { padding-top: 15px; }
+.mdee-footer-consistent .mdee-certifications .mdee-certification-mesti img { display: block; width: 140px; height: auto; max-width: 100%; margin: 0; }
+.mdee-footer-consistent .mdee-certification-number { display: block; color: #4a1014; font-size: 11px; line-height: 1.5; text-align: center; white-space: nowrap; }
+@media (min-width: 992px) {
+  .grid-navbar:has(.mdee-header-actions) { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); column-gap: 20px; }
+  .grid-navbar:has(.mdee-header-actions) .nav-button-wrap { min-width: 0; }
+  .nav-button-wrap .mdee-header-actions { flex-wrap: wrap; }
+}
+@media (min-width: 992px) and (max-width: 1250px) {
+  .nav-button-wrap .mdee-header-actions { flex-direction: column; align-items: flex-end; gap: 8px; }
+}
+@media (max-width: 991px) {
+  .grid-navbar:has(.mdee-header-actions) { grid-template-columns: 1fr auto; gap: 14px; }
+  .grid-navbar:has(.mdee-header-actions) > .w-nav-brand { grid-area: 1 / 1 / 2 / 2 !important; justify-self: start; }
+  .grid-navbar:has(.mdee-header-actions) > .nav-button.w-nav-button { grid-area: 1 / 2 / 2 / 3 !important; justify-self: end; }
+  .grid-navbar:has(.mdee-header-actions) > .nav-button-wrap { grid-area: 2 / 1 / 3 / -1 !important; width: 100%; justify-content: center; justify-self: stretch !important; }
+  .nav-button-wrap .mdee-header-actions { width: 100%; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .mdee-header-actions .mdee-social-icons { justify-content: center; }
+}
+@media (max-width: 599px) {
+  .nav-button-wrap .mdee-header-actions { flex-direction: column; }
+  .mdee-header-actions .mdee-social-icons { gap: 4px; }
+  .mdee-footer-consistent .mdee-certifications { gap: 18px; }
+}
