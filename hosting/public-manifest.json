@@ -57,6 +57,16 @@
       "sha256": "6a28f6eb3c379c6dbd2e223599f7855a37e5499dacd7f71d13b75217fc15fb4b"
     },
     {
+      "path": "asset/certifications/Logo_Halal_Malaysia_Web.svg",
+      "bytes": 24256,
+      "sha256": "c84cc557d5391cf52e830b056a7e46e9f9e23dd5ac506aed8b1bc140f2c994de"
+    },
+    {
+      "path": "asset/certifications/Logo_MeSTI_Web.svg",
+      "bytes": 50691,
+      "sha256": "a5e69e828ed4f58c359b2205ef99efbea3e389c5abd1e098f7ee9f7387c29d71"
+    },
+    {
       "path": "asset/COMBO POUCH SAMBAL PETAI TALANG 60G TANGAN ORI - OREN BG.jpg",
       "bytes": 2314450,
       "sha256": "de696c4b31928165dbe9e47747d044277871f0e91645bbbee5e7f2d3da34965d"
@@ -412,6 +422,31 @@
       "sha256": "78321f45371072e392bf5ea7f95259f07abe19b5906cc0cedb7e6e72d2487cfb"
     },
     {
+      "path": "asset/site-social-certifications.css",
+      "bytes": 4031,
+      "sha256": "0d70cc9db03d3f02f8d48d558d048525b6fdbd9aff8f302cf76a53953f1bbcf1"
+    },
+    {
+      "path": "asset/social/facebook.svg",
+      "bytes": 557,
+      "sha256": "daf5a4fff42cb6b9868b7eb61a9f742663cc128d929d37c85873b8b10eaa345a"
+    },
+    {
+      "path": "asset/social/instagram.svg",
+      "bytes": 2116,
+      "sha256": "9007b995b5d7f7de899ceac41e619e8c0caa1e3faec7eee70fe2b3584bcc4a21"
+    },
+    {
+      "path": "asset/social/shopee.svg",
+      "bytes": 1222,
+      "sha256": "b77d4cf6f829685937782a20850b1018fe8e9e59d44c41135ad5fdce626554f0"
+    },
+    {
+      "path": "asset/social/youtube.svg",
+      "bytes": 474,
+      "sha256": "7f5156448b9c1b65156e34e4443f0eff8b85f5afa783fc8a8d09f49380fed424"
+    },
+    {
       "path": "asset/step masak pes ckt.png",
       "bytes": 2350519,
       "sha256": "3da987ed6526a0eb5cf2173e1e5600b80c5ecc580746b234d9bb31ecf7381a57"
@@ -468,48 +503,48 @@
     },
     {
       "path": "contact.html",
-      "bytes": 88957,
-      "sha256": "df1421e1a836eb99aeb51cb5b279b6a03be21e624e8163f93d678043c009f8f9"
+      "bytes": 90371,
+      "sha256": "e68f98c1d3d73dc924d799f0bf1519437a454459c5ae37e76b9bd76b0d3b3504"
     },
     {
       "path": "home-shop.html",
-      "bytes": 160296,
-      "sha256": "b7eefa15366f95d94446432b644ad231cf647d4c51ae6f89b518c37ddd28852e"
+      "bytes": 161710,
+      "sha256": "357c4d04aa8f82b80f77592219cb77ff2189f5c1e0f8c29bfcff19c5085932d3"
     },
     {
       "path": "how-it-works.html",
-      "bytes": 94434,
-      "sha256": "7688fa479dba6e976efc156b23bdb98f658785b300ed9fcca564da60296d5ec7"
+      "bytes": 95848,
+      "sha256": "746f7523f2e303aa0b666f22eb5218b6403e7831037474bb0e8853cfebd9eaba"
     },
     {
       "path": "index.html",
-      "bytes": 114053,
-      "sha256": "069df8d3201d311a728b36aab8b59f268793866100226447e24f19f921be90d4"
+      "bytes": 115467,
+      "sha256": "8a0df808658513f1da6a87a81ac303bcba23f1dcd33bfa04dc3fc192aa943707"
     },
     {
       "path": "mi-goreng-mamak.html",
-      "bytes": 12966,
-      "sha256": "9dbdeeabd8b5807937f3df3210372f2d27f4cdc1bfbd247b1a9d7a6a4c3dbb56"
+      "bytes": 13513,
+      "sha256": "44830653ae45fe86eaa0547501cd274dc3e77c860406e304aadf60fa95af0325"
     },
     {
       "path": "nasi-goreng-kampung.html",
-      "bytes": 13228,
-      "sha256": "e31aeb21310c50c4bfce87515089c7c418dce3a7a1fb8a3058e45c5abc5cdd7a"
+      "bytes": 13775,
+      "sha256": "827945a3247d7440d76ce3cd73f7ad6d5b8d34b5a2ff081f48dc7af924d52ad5"
     },
     {
       "path": "our-story.html",
-      "bytes": 90252,
-      "sha256": "c5387224bef8d3329313126ef740c9f576706f1f7862118fc9992b861153fee0"
+      "bytes": 91666,
+      "sha256": "df64c5a28b1e5e99f03687f0ec16031da2918cc8bda3ef45da1f0af473d59bf3"
     },
     {
       "path": "privacy.html",
-      "bytes": 22633,
-      "sha256": "0bb76e85dffc628f0ad0a80e6c679ec8eca7cf86fc95295b7860d7a707cb43c6"
+      "bytes": 23180,
+      "sha256": "7fe7594d0bb41b982739f0f4e34affe3027a37c4fc795700e0cec73ddc2c106d"
     },
     {
       "path": "recipes.html",
-      "bytes": 101988,
-      "sha256": "6b2844f3b9759655afb44a1dbab9288694e14a94e2fcc254f64cf8b85f1411fa"
+      "bytes": 103402,
+      "sha256": "b3b970d331cc1ac502cedac79e105450d5195ae757b95808422c962d99cad719"
     }
   ],
   "gitLfFiles": [
@@ -549,49 +584,54 @@
       "sha256": "e9b44c5322730cffbd578581acbc48f91f941672560117fdd9febdee908ddc06"
     },
     {
+      "path": "asset/site-social-certifications.css",
+      "bytes": 3988,
+      "sha256": "3f6724361acc6c14389273120dfd2ec131f6c728d29f6e8642f0d14a3fe937a3"
+    },
+    {
       "path": "contact.html",
-      "bytes": 87480,
-      "sha256": "f2722ae85ab5c6ef6f784b0afb443f3cc8a90961cb29afc6755d40411549625d"
+      "bytes": 88897,
+      "sha256": "b91cab8b8ce05ba9fd269f223c82dcee6cb1c92ec7fd78d08db430c5a83c8237"
     },
     {
       "path": "home-shop.html",
-      "bytes": 157914,
-      "sha256": "e03545c311bc1b4d4939b5c15ee7ec3e708640d50e888b2abc4aeaf8cafa2735"
+      "bytes": 159331,
+      "sha256": "71f4ae62841cdeffa3c3efd8346c972a51f212b35eabeff78316dac560b3320a"
     },
     {
       "path": "how-it-works.html",
-      "bytes": 92755,
-      "sha256": "eeb34065ce9b9bc5e35a3a40df673d453e8654774b2b662074d387a89713c664"
+      "bytes": 94172,
+      "sha256": "5eb653ac5a3a0c92afc7d99feb3d2b47522b127f65ec5990934247e05bbd53a1"
     },
     {
       "path": "index.html",
-      "bytes": 112062,
-      "sha256": "61987d10957a8c621fb9f37fd596bfbc96274dd76a9858e799c0fe7d4c6ff988"
+      "bytes": 113479,
+      "sha256": "49b50ec4f0dcd63e219a27c1588bf429a4953492b8bf99e3329f3ab09ae59d72"
     },
     {
       "path": "mi-goreng-mamak.html",
-      "bytes": 12863,
-      "sha256": "a05754c89f386fdba41ea5c32b34fac890301b0a95cc8bacdabe3533531efd12"
+      "bytes": 13409,
+      "sha256": "9551ab0130a6b9d250f417afe62fad522290675fd023fad7191b9b8a5110bcb3"
     },
     {
       "path": "nasi-goreng-kampung.html",
-      "bytes": 13126,
-      "sha256": "5d3368ae6ed6b400d129fb4c7cfe6296ae6484738360154b663d736f70f4de3c"
+      "bytes": 13672,
+      "sha256": "11265bf5fd7fbd045cecc47355d885968e0257d25886f568c8ebef313c832faf"
     },
     {
       "path": "our-story.html",
-      "bytes": 88915,
-      "sha256": "4a3b1692aad19127e833c14f07c2829257e5ccaa0a40fb9e35012ddf989dc281"
+      "bytes": 90332,
+      "sha256": "d7f97c51dc947c0444394fd5147af0e48886d26aef00979edb8c5e6dd5b52259"
     },
     {
       "path": "privacy.html",
-      "bytes": 22550,
-      "sha256": "9490c747adff705903cf67cf8347ef305cd493cf1355c5e6be17c0e5714be963"
+      "bytes": 23096,
+      "sha256": "a6099b163e21e5f9fdb704ace18840384355429babf6a5460e673588677f8050"
     },
     {
       "path": "recipes.html",
-      "bytes": 100253,
-      "sha256": "f3a0c23b07f1da831fe1faf13792d079e7ff1e74ac6f818dc4ef51d74c5ed312"
+      "bytes": 101670,
+      "sha256": "caeb5dc2af96a0b5e6a7d066a536a4cf9de62fa0867ab0635280d43745f642b2"
     }
   ],
   "featureCommit": "589d63c3c39a1fca8ad4d36a049455154befd6ba",
