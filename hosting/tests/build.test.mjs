@@ -37,8 +37,8 @@ test('pinned baseline allowlist, SHA-256 hashes and Free limits', async () => {
     return baseline.gitLfFiles.find(variant => variant.path === f.path && variant.sha256 === actual?.sha256) || f;
   });
   assert.deepEqual(report.files, expected);
-  assert.equal(report.sourceFiles, 109);
-  assert.equal(report.outputFiles, 111);
+  assert.equal(report.sourceFiles, 110);
+  assert.equal(report.outputFiles, 112);
   assert(report.outputFiles < 20000);
   assert(report.maxAssetBytes <= 25 * 1024 * 1024);
   for (const file of report.files) assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root, 'dist', file.path))).digest('hex'), file.sha256);
