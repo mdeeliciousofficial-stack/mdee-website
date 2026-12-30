@@ -41,6 +41,10 @@ for (const p of pages) test(`${p}: original Halal then MeSTI badges and exact dr
 for (const p of pages) test(`${p}: entire baseline unchanged outside exact approved insertions/action slot`, () => {
   let s = read(p), before = original(p);
   if (p === 'our-story.html') {
+    // Subsequent exact owner copy; separate invariant locks every other slot.
+    s = s.replace(/<!-- story-legacy-copy-style:start -->[\s\S]*?<!-- story-legacy-copy-style:end -->\n/, '');
+    const content = /<div class="about-content">[\s\S]*?<\/div>(?=<div class="about-image-wrap">)/;
+    s = s.replace(content, before.match(content)[0]);
     // Later owner-approved media-only draft; its complete invariant is tested separately.
     s = s.replace(/<!-- story-culinary-style:start -->[\s\S]*?<!-- story-culinary-style:end -->\n/, '');
     s = s.replace(/<p class="story-culinary-ai-note">[^<]*<\/p>/, '');

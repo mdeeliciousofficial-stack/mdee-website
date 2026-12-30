@@ -16,6 +16,10 @@ test('frame retains baseline aspect and disclosure is scoped and visible',()=>{
 });
 test('all existing Our Story text, portraits, factory photos, header/footer/scripts stay identical outside the three exact approved slots',()=>{
  let s=read('our-story.html'),b=original('our-story.html');const before=tag(b);assert.equal(before.length,1);
+ // Subsequent owner-supplied hero copy is protected by its own complete-base test.
+ s=s.replace(/<!-- story-legacy-copy-style:start -->[\s\S]*?<!-- story-legacy-copy-style:end -->\n/,'');
+ const content=/<div class="about-content">[\s\S]*?<\/div>(?=<div class="about-image-wrap">)/;
+ s=s.replace(content,b.match(content)[0]);
  assert.equal((s.match(/<!-- story-culinary-style:start -->/g)||[]).length,1);
  s=s.replace(/<!-- story-culinary-style:start -->[\s\S]*?<!-- story-culinary-style:end -->\n/,'');
  assert.equal((s.match(/<p class="story-culinary-ai-note">/g)||[]).length,1);
