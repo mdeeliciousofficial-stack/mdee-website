@@ -40,6 +40,13 @@ for (const p of pages) test(`${p}: original Halal then MeSTI badges and exact dr
 });
 for (const p of pages) test(`${p}: entire baseline unchanged outside exact approved insertions/action slot`, () => {
   let s = read(p), before = original(p);
+  if (p === 'our-story.html') {
+    // Later owner-approved media-only draft; its complete invariant is tested separately.
+    s = s.replace(/<!-- story-culinary-style:start -->[\s\S]*?<!-- story-culinary-style:end -->\n/, '');
+    s = s.replace(/<p class="story-culinary-ai-note">[^<]*<\/p>/, '');
+    const image = /<img\b[^>]*class="about-image-2"[^>]*>/;
+    s = s.replace(image, before.match(image)[0]);
+  }
   s = s.replace(/<link rel="stylesheet" href="\/asset\/site-social-certifications.css">\n/, '');
   s = s.replace(/<!-- mdee-certifications:start -->[\s\S]*?<!-- mdee-certifications:end -->/, '');
   if (common.includes(p)) {

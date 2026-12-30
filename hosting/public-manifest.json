@@ -497,9 +497,9 @@
       "sha256": "4690fb838414b13252dafc86606c768d2de1584099b1a00713ba0fa6762d7b15"
     },
     {
-      "path": "asset/story/mdee-sauces-factory-kitchen.png",
-      "bytes": 2474297,
-      "sha256": "881f4727736bf7979a28bcb8f452deaa9a15fc185ab4347ffc830f2858ae4720"
+      "path": "asset/story/stir-frying-penang-char-koay-teow.webp",
+      "bytes": 392802,
+      "sha256": "6be1e21500842f02e78a912a3c56b4c7fb1c68f005ae5302844f0fd06b2fe119"
     },
     {
       "path": "contact.html",
@@ -533,8 +533,8 @@
     },
     {
       "path": "our-story.html",
-      "bytes": 91666,
-      "sha256": "df64c5a28b1e5e99f03687f0ec16031da2918cc8bda3ef45da1f0af473d59bf3"
+      "bytes": 92365,
+      "sha256": "17e8c6a9bb82f2d513d8377427c32bb4e50c909a233600e25ed7dde70e714d0b"
     },
     {
       "path": "privacy.html",
@@ -620,8 +620,8 @@
     },
     {
       "path": "our-story.html",
-      "bytes": 90332,
-      "sha256": "d7f97c51dc947c0444394fd5147af0e48886d26aef00979edb8c5e6dd5b52259"
+      "bytes": 91025,
+      "sha256": "9fbe35ecb20c9b18ae9ddd92937112e46e6e227e365d09dc64e2369ede6bcf0c"
     },
     {
       "path": "privacy.html",
